@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial clean commit"
+git remote add origin https://github.com/Chithambucj/Expensio.git
+git branch -M main
+git push -f origin main
